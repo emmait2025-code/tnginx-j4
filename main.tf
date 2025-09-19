@@ -13,7 +13,7 @@ provider "kubernetes" {
 
 variable "page_content" {
     type = string
-    default = "<h1 style=\"color:purple\">Version 1 - Nginx via Terraform</h1>"
+    default = "<h1 style=\"color:orange\">Version 2 - Nginx via Terraform</h1>"
 }
 
 resource "kubernetes_config_map" "nginx_index" {
